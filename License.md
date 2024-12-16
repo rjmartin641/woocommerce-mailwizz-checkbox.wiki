@@ -1,0 +1,1 @@
+This plugin is licensed under the [GPL v2 or later](https://www.gnu.org/licenses/gpl-2.0.html). You are free to modify and redistribute it under the same license terms.
