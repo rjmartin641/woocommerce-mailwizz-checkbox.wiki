@@ -10,7 +10,8 @@ Check for conflicts with other plugins that modify the checkout page.
 Verify your API Key and Endpoint in WooCommerce > Settings > MailWizz.
 Check your PHP error logs if Debug Mode is enabled.
 Make sure the MailWizz API credentials have the correct permissions to add subscribers.
-No Debug Logs:
+
+**No Debug Logs:**
 
 Ensure mailwizz_debug_mode is enabled.
 Check your site’s wp-content/debug.log or hosting error logs.
